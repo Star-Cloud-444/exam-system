@@ -1,8 +1,12 @@
 <template>
   <div id="app">
     <div id="nav">
-      <router-link to="/">Home</router-link> |
-      <router-link to="/about">About</router-link>
+      <router-link to="/Home">主页</router-link> |
+      <router-link to="/about">测试接口</router-link> |
+      <router-link to="/login">登录</router-link> |
+      <router-link to="/user">用户管理</router-link> |
+      <router-link to="/question">题目管理</router-link>|
+      <router-link to="/bank">题库管理</router-link>
     </div>
     <router-view/>
   </div>
@@ -18,7 +22,7 @@
 }
 
 #nav {
-  padding: 30px;
+  padding: 20px;
 
   a {
     font-weight: bold;
